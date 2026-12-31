@@ -1,0 +1,8 @@
+{
+  "name": "MCBE-LEAudio-Fix",
+  "version": "1.0.0",
+  "description": "Fixes MCBE GameCore FMOD WASAPI audio & frame stuttering on Bluetooth LE Audio devices",
+  "author": "prototies",
+  "type": "preload-native",
+  "entry": "mcbe_leaudio_fix.dll"
+}

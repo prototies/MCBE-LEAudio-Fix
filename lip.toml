@@ -1,0 +1,20 @@
+format = 4
+id = "github.com/prototies/MCBE-LEAudio-Fix"
+version = "1.0.0"
+
+[info]
+name = "MCBE-LEAudio-Fix"
+description = "Fixes MCBE GameCore FMOD WASAPI audio & frame stuttering on Bluetooth LE Audio devices"
+tags = ["type:mod", "utility", "audio"]
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+preserve = [
+    "mods/MCBE-LEAudio-Fix/mcbe_leaudio_fix.ini",
+]
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/MCBE-LEAudio-Fix-client-windows-x64.zip"]
+place = [{ src = "MCBE-LEAudio-Fix/", dest = "mods/MCBE-LEAudio-Fix/" }]

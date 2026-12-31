@@ -1,0 +1,23 @@
+# Compiled binaries & build outputs
+*.o
+*.obj
+*.dll
+*.exe
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.log
+*.zip
+build/
+dist/
+bin/
+out/
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo

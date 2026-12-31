@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  release:
+    types:
+      - published
+
+jobs:
+  build-and-upload:
+    permissions:
+      contents: write
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build O3 release package
+        shell: pwsh
+        run: ./scripts/build.ps1 -Package
+
+      - name: Upload LIP package to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/MCBE-LEAudio-Fix-client-windows-x64.zip

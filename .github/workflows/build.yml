@@ -1,0 +1,22 @@
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build O3 release DLL
+        shell: pwsh
+        run: ./scripts/build.ps1 -Package
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MCBE-LEAudio-Fix-client-windows-x64
+          path: dist/MCBE-LEAudio-Fix-client-windows-x64.zip
